@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Le Champion</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom CSS File -->
+  <link href="style.css" rel="stylesheet">
+
+
+</head>
+
+<body class="index-page">
+
+  <div id="header-placeholder"></div>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title position-relative" data-aos="fade" style="background-image: url(assets/img/page-title-bg.webp);">
+      <div class="container position-relative">
+        <h1>Aires de Jeux</h1>
+     
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Games Section -->
+    <section id="games" class="events section">
+
+  
+
+      <!-- Kids Games Carousel -->
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="container section-title" data-aos="fade-up">
+        <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Aire de Jeux Enfants</h2>
+        <p>Divertissement pour Enfants
+      </div><!-- End Section Title -->
+       
+        
+      
+      </div><!-- End Section Title -->
+
+     
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000,
+                "disableOnInteraction": false
+              },
+              "slidesPerView": 1,
+              "spaceBetween": 20,
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6">
+                  <img src="assets/img/menu/cake.jpg" class="img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h4>Jeux Éducatifs</h4>
+                  <p class="fst-italic">
+                    Jeux interactifs pour développer les compétences des enfants.
+                  </p>
+                  <ul>
+                    <li><i class="bi bi-check2-circle"></i> <span>Apprentissage ludique.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Surveillance attentive.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Espace sécurisé.</span></li>
+                  </ul>
+                  <p>
+                    Découvrez nos jeux pour enfants.
+                  </p>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal" data-game="Jeux Éducatifs">S'enregistrer</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6">
+                  <img src="assets/img/menu/mozzarella.jpg" class="img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h4>Activités Créatives</h4>
+                  <p class="fst-italic">
+                    Dessin, coloriage et ateliers manuels pour stimuler l'imagination.
+                  </p>
+                  <ul>
+                    <li><i class="bi bi-check2-circle"></i> <span>Matériel de qualité.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Encadrement pédagogique.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Fun garanti.</span></li>
+                  </ul>
+                  <p>
+                    Laissez vos enfants s'amuser et créer.
+                  </p>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal" data-game="Activités Créatives">S'enregistrer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+      <!-- Adults Games Carousel -->
+      <div class="container mt-5" data-aos="fade-up" data-aos-delay="200">
+        <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Aire de Jeux Adultes</h2>
+         <p>Divertissement pour Adultes </p>
+      </div><!-- End Section Title -->
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000,
+                "disableOnInteraction": false
+              },
+              "slidesPerView": 1,
+              "spaceBetween": 20,
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6">
+                  <img src="assets/img/menu/bread-barrel.jpg" class="img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h4>Billard</h4>
+                  <p class="fst-italic">
+                    Tables de billard de qualité pour des parties endiablées.
+                  </p>
+                  <ul>
+                    <li><i class="bi bi-check2-circle"></i> <span>Équipement professionnel.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Ambiance conviviale.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Tournois organisés.</span></li>
+                  </ul>
+                  <p>
+                    Défiez vos amis au billard.
+                  </p>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal" data-game="Billard">S'enregistrer</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row gy-4 event-item">
+                <div class="col-lg-6">
+                  <img src="assets/img/menu/tuscan-grilled.jpg" class="img-fluid" alt="">
+                </div>
+                <div class="col-lg-6 pt-4 pt-lg-0 content">
+                  <h4>Fléchettes et Jeux de Société</h4>
+                  <p class="fst-italic">
+                    Cibles de fléchettes et jeux de société variés pour tous les goûts.
+                  </p>
+                  <ul>
+                    <li><i class="bi bi-check2-circle"></i> <span>Jeux classiques et modernes.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Espace détente.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span>Boissons disponibles.</span></li>
+                  </ul>
+                  <p>
+                    Passez des moments agréables entre amis.
+                  </p>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal" data-game="Fléchettes et Jeux de Société">S'enregistrer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+    </section><!-- /Games Section -->
+
+  </main>
+
+  <!-- Registration Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="registerModalLabel">S'inscrire pour les Jeux</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="registerForm">
+            <div class="mb-3">
+              <label for="registerName" class="form-label">Nom complet</label>
+              <input type="text" class="form-control" id="registerName" required>
+            </div>
+            <div class="mb-3">
+              <label for="registerEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="registerEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="registerGame" class="form-label">Jeu sélectionné</label>
+              <input type="text" class="form-control" id="registerGame" readonly>
+            </div>
+            <button type="submit" class="btn btn-primary">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Custom JS File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

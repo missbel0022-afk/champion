@@ -1,0 +1,311 @@
+/* Styles personnalisés pour Le Champion */
+
+/* Bouton Panier Flottant (si nécessaire) */
+.cart-float-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    background-color: #cda45e;
+    color: #fff;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.cart-float-btn:hover {
+    transform: scale(1.1);
+    color: #fff;
+}
+
+.cart-count {
+    font-size: 0.8rem;
+    background-color: #d9534f;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    vertical-align: top;
+    margin-left: -5px;
+}
+
+/* Toast Notification */
+.toast-container {
+    z-index: 10000;
+}
+
+/* --- Thème Sombre pour la Modale (Détails Menu) --- */
+.modal-content {
+    background-color: #1a1814; /* Couleur de fond sombre */
+    color: #fff;
+    border: 1px solid #37332a;
+}
+
+.modal-header {
+    border-bottom: 1px solid #37332a;
+}
+
+.modal-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%); /* Rend la croix blanche */
+}
+
+.modal-footer {
+    border-top: 1px solid #37332a;
+}
+
+/* --- Styles des Champs de Recherche & Formulaires --- */
+.form-control, .form-select {
+    background-color: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+     color: rgba(255, 255, 255, 0.925) !important;
+    
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    border-color: #cda45e !important;
+    box-shadow: none !important;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+
+.input-group-text {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+
+    border-left: none !important;
+}
+
+/* --- Section Panier sur la page Commande --- */
+.cart-summary {
+    border: 1px solid #cda45e;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Icônes Date/Heure en Blanc --- */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+    color: black;
+}
+
+/* --- Barre de Recherche Accueil --- */
+#home-search {
+    background-color: transparent !important;
+    border: 2px solid #cda45e !important;
+    border-right: none !important; /* Pas de bordure à droite pour coller au bouton */
+    color: #fff !important;
+    border-radius: 50px 0 0 50px !important; /* Arrondi à gauche */
+    padding: 8px 20px !important;
+    height: 44px; /* Hauteur fixe pour l'alignement */
+}
+
+#home-search:focus {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: #cda45e !important;
+    box-shadow: none !important;
+}
+
+#home-search-btn {
+    background-color: transparent !important;
+    border: 2px solid #cda45e !important;
+    border-left: none !important; /* Pas de bordure à gauche */
+    color: #cda45e !important;
+    border-radius: 0 50px 50px 0 !important; /* Arrondi à droite */
+    cursor: pointer;
+    padding-right: 20px !important;
+    transition: 0.3s;
+}
+
+#home-search-btn:hover {
+    background-color: #cda45e !important;
+    color: #fff !important;
+}
+
+/* --- Barre de Recherche Menu --- */
+#menu-search {
+    background-color: transparent !important;
+    border: 2px solid #cda45e !important;
+    border-right: none !important; /* Pas de bordure à droite pour coller au bouton */
+    color: #fff !important;
+    border-radius: 50px 0 0 50px !important; /* Arrondi à gauche */
+    padding: 8px 20px !important;
+    height: 44px; /* Hauteur fixe pour l'alignement */
+}
+
+#menu-search:focus {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border-color: #cda45e !important;
+    box-shadow: none !important;
+}
+
+#menu-search + .input-group-text {
+    background-color: transparent !important;
+    border: 2px solid #cda45e !important;
+    border-left: none !important; /* Pas de bordure à gauche */
+    color: #cda45e !important;
+    border-radius: 0 50px 50px 0 !important; /* Arrondi à droite */
+    cursor: pointer;
+    padding: 8px 20px !important;
+    transition: 0.3s;
+}
+
+#menu-search + .input-group-text:hover {
+    background-color: #cda45e !important;
+    color: #fff !important;
+}
+
+/* --- Unification des Boutons (Style "Commander/Réserver") --- */
+button:not(.btn-close):not(.navbar-toggler):not(.nav-link):not(.accordion-button):not(.gbtn),
+.btn:not(.btn-close):not(.navbar-toggler):not(.nav-link):not(.accordion-button):not(.cart-float-btn):not(.gbtn),
+.btn-add-cart,
+input[type="submit"] {
+    background-color: transparent !important;
+    border: 2px solid #cda45e !important;
+    color: #fff !important;
+    border-radius: 50px !important;
+    padding: 8px 30px !important;
+    text-transform: uppercase;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    transition: 0.3s all ease-in-out !important;
+    letter-spacing: 1px;
+}
+
+button:not(.btn-close):not(.navbar-toggler):not(.nav-link):not(.accordion-button):not(.gbtn):hover,
+.btn:not(.btn-close):not(.navbar-toggler):not(.nav-link):not(.accordion-button):not(.cart-float-btn):not(.gbtn):hover,
+.btn-add-cart:hover,
+input[type="submit"]:hover {
+    background-color: #cda45e !important;
+    color: #fff !important;
+}
+
+/* Ajustement pour les petits boutons (ex: dans le panier ou admin) */
+/* Ajustement pour les petits boutons (ex: dans le panier) */
+.btn-sm, .btn-group-sm > .btn {
+    padding: 4px 12px !important;
+    font-size: 12px !important;
+}
+
+/* --- Correction Background Section Plats Populaires (Page Spécialités) --- */
+#popular-dishes {
+    background-color: var(--background-color) !important;
+}
+
+/* --- Carrousel "Nos Stars" (Style Testimonial) --- */
+#popular-menu .menu-item {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin-top: 0 !important;
+    display: block !important;
+    text-align: left;
+    height: auto !important;
+}
+
+#popular-menu .menu-content-box {
+    background: #1a1814; /* Fond sombre */
+    padding: 20px 20px 60px 20px;
+    border-radius: 6px;
+    position: relative;
+    border: 1px solid #37332a;
+    margin: 0 15px;
+}
+
+#popular-menu .menu-img {
+    width: 90px !important;
+    height: 90px !important;
+    border-radius: 50%;
+    margin: -45px 0 0 40px !important; /* Chevauchement vers le haut */
+    position: relative;
+    z-index: 2;
+    border: 6px solid #0c0b09 !important; /* Couleur de fond du body pour la bordure */
+    object-fit: cover;
+    float: none !important;
+    padding: 0 !important;
+}
+
+#popular-menu h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 10px 0 5px 45px;
+    color: #fff;
+}
+
+#popular-menu .ingredients {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 15px;
+}
+
+#popular-menu .price {
+    color: #cda45e !important;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+
+/* --- Section Événements (Lisibilité) --- */
+.event-content-overlay {
+    background: rgba(12, 11, 9, 0.9); /* Fond très sombre pour lisibilité */
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+    border-top: 3px solid #cda45e;
+    width: 100%;
+}
+
+.event-content-overlay h3 {
+    color: #cda45e !important;
+    font-weight: 700;
+}
+
+/* --- Exception pour le bouton Newsletter (Restauration du style d'origine) --- */
+.footer .footer-newsletter .newsletter-form input[type="submit"] {
+    background-color: var(--accent-color) !important;
+    border: 0 !important;
+    color: var(--contrast-color) !important;
+    border-radius: 0 !important;
+    padding: 1px 30px !important;
+    margin: 0 !important;
+    height: auto !important; /* S'adapte à la hauteur du champ */
+    flex: 1 !important; /* Force la même largeur que le champ (50/50) */
+}
+
+.footer .footer-newsletter .newsletter-form input[type="submit"]:hover {
+    background-color: color-mix(in srgb, var(--accent-color), transparent 20%) !important;
+    color: var(--contrast-color) !important;
+}
+
+/* --- Ajustement Newsletter (Largeur et Centrage) --- */
+.footer .footer-newsletter .newsletter-form {
+    width: 100% !important; /* Pleine largeur sur mobile */
+    margin: 0 auto !important;
+    display: flex !important; /* Force l'alignement sur une ligne */
+    flex-wrap: nowrap !important;
+}
+
+@media (min-width: 992px) {
+    .footer .footer-newsletter .newsletter-form {
+        width: 100% !important; /* Couvre l'espace disponible */
+    }
+}
+
+.footer .footer-newsletter .newsletter-form input[type=email] {
+    padding: 10px 15px !important; /* Format standard contact */
+    border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%) !important;
+    background-color: color-mix(in srgb, var(--background-color), transparent 20%) !important;
+    width: auto !important;
+    flex: 1 !important; /* Force la même largeur que le bouton (50/50) */
+}

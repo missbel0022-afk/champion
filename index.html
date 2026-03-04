@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Le Champion</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom CSS File -->
+  <link href="style.css" rel="stylesheet">
+
+
+</head>
+
+<body class="index-page">
+
+  <div id="header-placeholder"></div>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 d-flex flex-column align-items-center">
+            <h2 data-aos="fade-up" data-aos-delay="100">Bienvenue au restaurant <span>Le Champion</span></h2>
+            <p data-aos="fade-up" data-aos-delay="200">Livrant une excellente nourriture depuis plus de 18 ans !</p>
+            <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+              <a href="order.html" class="cta-btn">Commander maintenant</a>
+              <a href="reservation.html" class="cta-btn">Réserver maintenant</a>
+            </div>
+            <div>
+
+            </div>
+            <div class="d-flex justify-content-center mt-4 w-100" data-aos="fade-up" data-aos-delay="400">
+              <div class="input-group" style="max-width: 600px;">
+                <input type="text" id="home-search" placeholder="Rechercher un menu..." class="form-control">
+                <span class="input-group-text" id="home-search-btn"><i class="bi bi-search"></i></span>
+              </div>
+            </div>
+            <div class="mt-5" data-aos="fade-up" data-aos-delay="500">
+              <a href="" class="glightbox pulsating-play-btn"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>POURQUOI NOTRE RESTAURANT</h2>
+        <p>Pourquoi Choisir Notre Restaurant</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card-item">
+              <h4><a href="" class="stretched-link">Qualité Supérieure</a></h4>
+              <p>Nous nous efforçons de fournir les meilleurs ingrédients et un service impeccable. Et nous tenons vraiment à cet engagement.</p>
+            </div>
+          </div><!-- Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-item">
+              <h4><a href="" class="stretched-link">Service Exceptionnel</a></h4>
+              <p>Nous évitons les occasions de décevoir nos clients. Les vérités que nous dictons sont positives et directes.</p>
+            </div>
+          </div><!-- Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card-item">
+              <h4><a href="" class="stretched-link">Ambiance Chaleureuse</a></h4>
+              <p>Tous nos efforts sont consacrés à créer une expérience agréable. La vie est douloureuse sans plaisir, et nous visons à le nommer.</p>
+            </div>
+          </div><!-- Card Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Popular Dishes Section -->
+    <section id="popular-menu" class="menu section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nos Stars</h2>
+        <p>Plats Populaires</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="swiper init-swiper" data-speed="600" data-delay="5000" data-breakpoints="{ &quot;320&quot;: { &quot;slidesPerView&quot;: 1, &quot;spaceBetween&quot;: 40 }, &quot;1200&quot;: { &quot;slidesPerView&quot;: 3, &quot;spaceBetween&quot;: 40 } }">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 20
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="menu-item">
+                <div class="menu-content-box">
+                  <p class="ingredients">Bœuf haché, fromage, bacon, légumes frais</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">10.000 FCFA</span>
+                    <button class="btn-add-cart btn btn-sm btn-primary rounded-circle p-2" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;" data-id="1" data-name="Burger Champion" data-price="10000">
+                      <i class="bi bi-cart-plus"></i>
+                    </button>
+                  </div>
+                </div>
+                <a href="assets/img/menu/lobster-roll.jpg" class="glightbox"><img src="assets/img/menu/lobster-roll.jpg" class="menu-img" alt=""></a>
+                <h3>Burger Champion</h3>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="menu-item">
+                <div class="menu-content-box">
+                  <p class="ingredients">Pâtes fraîches, crème, lardons, parmesan</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">12.000 FCFA</span>
+                    <button class="btn-add-cart btn btn-sm btn-primary rounded-circle p-2" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;" data-id="2" data-name="Pâtes Carbonara" data-price="12000">
+                      <i class="bi bi-cart-plus"></i>
+                    </button>
+                  </div>
+                </div>
+                <a href="assets/img/menu/mozzarella.jpg" class="glightbox"><img src="assets/img/menu/mozzarella.jpg" class="menu-img" alt=""></a>
+                <h3>Pâtes Carbonara</h3>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="menu-item">
+                <div class="menu-content-box">
+                  <p class="ingredients">Poulet frais, herbes aromatiques, légumes grillés</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">15.000 FCFA</span>
+                    <button class="btn-add-cart btn btn-sm btn-primary rounded-circle p-2" style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;" data-id="3" data-name="Poulet Grillé" data-price="15000">
+                      <i class="bi bi-cart-plus"></i>
+                    </button>
+                  </div>
+                </div>
+                <a href="assets/img/menu/tuscan-grilled.jpg" class="glightbox"><img src="assets/img/menu/tuscan-grilled.jpg" class="menu-img" alt=""></a>
+                <h3>Poulet Grillé</h3>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section><!-- /Popular Dishes Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Témoignages</h2>
+        <p>Ce qu'ils disent de nous</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper" data-speed="600" data-delay="5000" data-breakpoints="{ &quot;320&quot;: { &quot;slidesPerView&quot;: 1, &quot;spaceBetween&quot;: 40 }, &quot;1200&quot;: { &quot;slidesPerView&quot;: 3, &quot;spaceBetween&quot;: 40 } }">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 20
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+            <p>
+              <i class=" bi bi-quote quote-icon-left"></i>
+                <span>Un service impeccable et une cuisine délicieuse. L'ambiance est chaleureuse et le personnel est très accueillant. Je recommande vivement ce restaurant pour toutes les occasions.</span>
+                <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                <h3>Saul Goodman</h3>
+                <h4>PDG &amp; Fondateur</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>J'ai passé une soirée merveilleuse. Les plats sont préparés avec soin et les saveurs sont au rendez-vous. Une expérience culinaire inoubliable !</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                <h3>Sara Wilsson</h3>
+                <h4>Designer</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Le meilleur restaurant de la ville ! Les ingrédients sont frais et de qualité. Le service est rapide et efficace. Bravo à toute l'équipe.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                <h3>Jena Karlis</h3>
+                <h4>Propriétaire de magasin</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Une découverte fantastique. Le menu est varié et original. J'ai particulièrement apprécié les desserts. Je reviendrai sans hésiter.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+                <h3>Matt Brandon</h3>
+                <h4>Freelance</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Un endroit parfait pour se détendre entre amis. Les cocktails sont excellents et l'ambiance musicale est très agréable. Merci pour ce bon moment.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
+                <h3>John Larson</h3>
+                <h4>Entrepreneur</h4>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Events Preview Section -->
+    <section id="events-preview" class="events section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>À ne pas manquer</h2>
+        <p>Événements & Promotions</p>
+      </div>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <div class="event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-slider/events-slider-1.jpg); height: 300px; background-size: cover; border-radius: 8px; overflow: hidden;">
+              <div class="event-content-overlay">
+                <h3>Soirée Anniversaire</h3>
+                <div class="price text-white mb-2"><span>Dès 150.000 FCFA</span></div>
+                <p class="text-white-50 mb-0">Pack tout compris pour vos fêtes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-slider/events-slider-2.jpg); height: 300px; background-size: cover; border-radius: 8px; overflow: hidden;">
+              <div class="event-content-overlay">
+                <h3>Happy Hour</h3>
+                <div class="price text-white mb-2"><span>-20%</span></div>
+                <p class="text-white-50 mb-0">Tous les jeudis de 18h à 20h sur les cocktails.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="events.html" class="btn btn-primary">Voir Tous les Événements</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Contactez-Nous</p>
+      </div><!-- End Section Title -->
+
+      <div class="mb-5" data-aos="fade-up" data-aos-delay="200">
+        <iframe style="border:0; width: 100%; height: 400px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-74.006138!3d40.710059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div><!-- End Google Maps -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Adresse</h3>
+              <p>Rue 0000, Cotonou, Bénin</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-clock flex-shrink-0"></i>
+              <div>
+                <h3>Heures d'Ouverture</h3>
+                <p>Lundi-Samedi:<br>11:00 - 23:00</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Appelez-Nous</h3>
+                <p>+229 01 00 00 00 00</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Écrivez-Nous</h3>
+                <p>contact@lechampion.bj</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Votre Nom" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Votre Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Sujet" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Chargement</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Votre message a été envoyé. Merci !</div>
+
+                  <button type="submit">Envoyer le Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  
+  <!-- Custom JS File -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
